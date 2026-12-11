@@ -25,7 +25,7 @@ Ce dépôt regroupe mes travaux pratiques réalisés avec *React* et *MERN*, acc
 
 ## 3. MERN Todo App v2 (mern-todo-app-v2-main)
 
-👉 **[Accéder au code de MERN Todo App v2](https://github.com/mariamsoulaiman95-a11y/TP-REACT1/tree/main/mern-todo-app-v2-main)**
+👉 **[Accéder au code de MERN Todo App v2](https://github.com/mariamsoulaiman95-a11y/TP-REACT1/tree/main/mern-todo-app-v2)**
 
 ### Captures d'écran
 ![MERN Todo App v2 - Capture 1](capture/TP311.png)
