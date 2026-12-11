@@ -10,7 +10,7 @@ Ce dépôt regroupe mes travaux pratiques réalisés avec *React* et *MERN*, acc
 
 ### Captures d'écran
 ![Films App - Capture 1](capture/TP11.png)
-![Films App - Capture 2](capture/TP12.png)
+![Films App - Capture 2](capture/TP112.png)
 
 ---
 
